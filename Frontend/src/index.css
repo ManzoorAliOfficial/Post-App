@@ -1,0 +1,262 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f5f8fd;
+}
+
+.app-name {
+  text-align: center;
+  padding: 16px;
+  background: white;
+  color: #2563eb;
+  font-size: 22px;
+  font-weight: 700;
+  border-bottom: 1px solid #e8efff;
+}
+
+/* Create Post Card */
+
+.createPost {
+  width: 90%;
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e8efff;
+  border-radius: 24px;
+  box-shadow: 0 10px 40px rgba(37, 99, 235, 0.09);
+}
+
+/* Heading */
+
+.createPost h1 {
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 28px;
+  letter-spacing: -0.7px;
+}
+
+/* Form */
+
+.createPost form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Image Upload */
+
+.createPost input[type="file"] {
+  width: 100%;
+  padding: 60px 15px;
+  background: #f0f6ff;
+  border: 2px dashed #bfdbfe;
+  border-radius: 18px;
+  color: #64748b;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.createPost input[type="file"]:hover {
+  border-color: #2563eb;
+  background: #eaf2ff;
+}
+
+.createPost input[type="file"]::file-selector-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-right: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.createPost input[type="file"]::file-selector-button:hover {
+  background: #1d4ed8;
+}
+
+/* Caption */
+
+.createPost input[type="text"] {
+  width: 100%;
+  padding: 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  font-size: 16px;
+  color: #0f172a;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.createPost input[type="text"]::placeholder {
+  color: #94a3b8;
+}
+
+.createPost input[type="text"]:focus {
+  background: #ffffff;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+/* Upload Button */
+
+.createPost button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6);
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+  transition: 0.3s ease;
+}
+
+.createPost button:hover {
+  background: linear-gradient(135deg, #1d4ed8, #2563eb);
+  transform: translateY(-2px);
+}
+
+.createPost button:active {
+  transform: scale(0.97);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .createPost {
+    width: 92%;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .createPost h1 {
+    font-size: 23px;
+  }
+
+  .createPost input[type="file"] {
+    padding: 50px 10px;
+    font-size: 12px;
+  }
+
+  .createPost input[type="file"]::file-selector-button {
+    padding: 11px 13px;
+    font-size: 13px;
+  }
+}
+
+/* Feed Section */
+
+.feed-section {
+  width: 92%;
+  max-width: 480px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Feed Heading */
+
+.feed-section h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2563eb;
+  letter-spacing: -0.8px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+/* Post Card */
+
+.post {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e8efff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(37, 99, 235, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.post:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(37, 99, 235, 0.14);
+}
+
+/* Post Image */
+
+.post img {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+  background-color: #f0f6ff;
+}
+
+/* Post Caption */
+
+.post p {
+  padding: 18px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1e293b;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* No Posts Available */
+
+.feed-section > p {
+  text-align: center;
+  color: #64748b;
+  font-size: 15px;
+  padding: 50px 20px;
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px dashed #bfdbfe;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+  .feed-section {
+    width: 94%;
+    margin: 20px auto;
+    gap: 18px;
+  }
+
+  .feed-section h1 {
+    font-size: 24px;
+  }
+
+  .post {
+    border-radius: 18px;
+  }
+
+  .post img {
+    max-height: 420px;
+  }
+
+  .post p {
+    padding: 15px 16px;
+    font-size: 14px;
+  }
+}
